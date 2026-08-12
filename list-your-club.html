@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>List Your Club — CourtsNearMe</title>
+<meta name="description" content="List your tennis, padel, basketball or pickleball club on CourtsNearMe — free." />
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-paper text-ink font-sans">
+
+<div id="nav-mount"></div>
+
+<section class="max-w-5xl mx-auto px-5 md:px-8 py-16 md:py-24 grid lg:grid-cols-5 gap-14">
+  <div class="lg:col-span-2">
+    <p class="text-sm font-semibold tracking-widest uppercase text-muted mb-3">For club owners</p>
+    <h1 class="font-heading font-bold text-3xl md:text-4xl mb-5">Get your club in front of players searching right now.</h1>
+    <p class="text-ink-soft leading-relaxed mb-8">CourtsNearMe is a free, worldwide directory for tennis, padel, basketball and pickleball clubs. Tell us about your club below — it opens a prefilled email to our listings team, no account needed.</p>
+
+    <ul class="space-y-4">
+      <li class="flex items-start gap-3">
+        <span class="w-8 h-8 rounded-full bg-paper-alt flex items-center justify-center flex-shrink-0 text-ink mt-0.5" data-icon="checkCircle"></span>
+        <span class="text-sm text-ink-soft">Free listing with photos, ratings and amenities</span>
+      </li>
+      <li class="flex items-start gap-3">
+        <span class="w-8 h-8 rounded-full bg-paper-alt flex items-center justify-center flex-shrink-0 text-ink mt-0.5" data-icon="whatsapp"></span>
+        <span class="text-sm text-ink-soft">Players contact you directly on WhatsApp or Instagram</span>
+      </li>
+      <li class="flex items-start gap-3">
+        <span class="w-8 h-8 rounded-full bg-paper-alt flex items-center justify-center flex-shrink-0 text-ink mt-0.5" data-icon="calendar"></span>
+        <span class="text-sm text-ink-soft">Promote tournaments and social events to nearby players</span>
+      </li>
+    </ul>
+  </div>
+
+  <div class="lg:col-span-3">
+    <form id="listClubForm" class="bg-card border border-border rounded-2xl p-6 md:p-8 space-y-5">
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-sm font-medium mb-1.5" for="clubName">Club name *</label>
+          <input required id="clubName" name="clubName" type="text" class="input w-full" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1.5" for="sport">Sport *</label>
+          <select required id="sport" name="sport" class="input w-full">
+            <option value="">Select…</option>
+            <option value="Tennis">Tennis</option>
+            <option value="Padel">Padel</option>
+            <option value="Basketball">Basketball</option>
+            <option value="Pickleball">Pickleball</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-sm font-medium mb-1.5" for="city">City *</label>
+          <input required id="city" name="city" type="text" class="input w-full" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1.5" for="country">Country *</label>
+          <input required id="country" name="country" type="text" class="input w-full" />
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1.5" for="address">Address</label>
+        <input id="address" name="address" type="text" class="input w-full" />
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-sm font-medium mb-1.5" for="email">Contact email *</label>
+          <input required id="email" name="email" type="email" class="input w-full" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1.5" for="phone">Phone / WhatsApp</label>
+          <input id="phone" name="phone" type="tel" class="input w-full" placeholder="+1 555 123 4567" />
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-sm font-medium mb-1.5" for="instagram">Instagram</label>
+          <input id="instagram" name="instagram" type="text" class="input w-full" placeholder="https://instagram.com/yourclub" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1.5" for="website">Website</label>
+          <input id="website" name="website" type="text" class="input w-full" placeholder="https://yourclub.com" />
+        </div>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1.5" for="message">Tell us about your club</label>
+        <textarea id="message" name="message" rows="4" class="input w-full" placeholder="Number of courts, indoor/outdoor, amenities, upcoming events..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-full">Send listing request</button>
+      <p id="formNote" class="hidden text-sm text-ink-soft bg-paper-alt rounded-lg p-3.5">
+        Opening your email client with your details prefilled — just hit send. If nothing opened, email us directly at
+        <a href="mailto:hello@courtsnearme.com" class="underline">hello@courtsnearme.com</a>.
+      </p>
+    </form>
+  </div>
+</section>
+
+<div id="footer-mount"></div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/images.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/list-your-club.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("[data-icon]").forEach((el) => { el.innerHTML = ICONS[el.dataset.icon] || ""; });
+  });
+</script>
+</body>
+</html>

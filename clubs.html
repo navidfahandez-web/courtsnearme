@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Browse Clubs — CourtsNearMe</title>
+<meta name="description" content="Browse tennis, padel, basketball and pickleball clubs by sport, city or country." />
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-paper text-ink font-sans">
+
+<div id="nav-mount"></div>
+
+<!-- FILTER BAR -->
+<div class="filter-bar">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-4">
+    <div id="sportTabs" class="flex items-center gap-6 overflow-x-auto chip-row mb-4"></div>
+    <div class="flex flex-wrap items-center gap-3">
+      <div class="flex-1 min-w-[220px] flex items-center gap-2 bg-white border border-border rounded-lg px-3.5 py-2.5">
+        <span class="text-muted w-4 h-4" id="searchIconMount"></span>
+        <input id="searchInput" type="text" placeholder="Search club, city or country..." class="flex-1 outline-none text-sm placeholder:text-muted" />
+      </div>
+      <select id="citySelect" class="input !py-2.5 !px-3 text-sm w-auto bg-white"></select>
+      <select id="countrySelect" class="input !py-2.5 !px-3 text-sm w-auto bg-white"></select>
+      <select id="sortSelect" class="input !py-2.5 !px-3 text-sm w-auto bg-white">
+        <option value="rating">Sort: Top rated</option>
+        <option value="name">Sort: Name A–Z</option>
+      </select>
+      <button id="clearFiltersBtn" type="button" class="btn btn-secondary btn-sm">Clear</button>
+    </div>
+  </div>
+</div>
+
+<!-- RESULTS -->
+<main class="max-w-7xl mx-auto px-5 md:px-8 py-8 md:py-10">
+  <p id="resultsCount" class="text-sm text-muted mb-6">— clubs</p>
+  <div id="resultsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+  <div id="emptyState" class="hidden text-center py-24">
+    <div class="w-14 h-14 rounded-full bg-paper-alt flex items-center justify-center mx-auto mb-5 text-muted" id="emptyIconMount"></div>
+    <h3 class="font-heading font-semibold text-xl mb-2">No clubs match those filters</h3>
+    <p class="text-sm text-muted max-w-sm mx-auto">Try a different city, country or sport — or clear your filters to see everything.</p>
+  </div>
+</main>
+
+<div id="footer-mount"></div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/images.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/clubs.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("searchIconMount").innerHTML = ICONS.search;
+    document.getElementById("emptyIconMount").innerHTML = ICONS.search;
+  });
+</script>
+</body>
+</html>

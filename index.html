@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CourtsNearMe — Find Tennis, Padel, Basketball &amp; Pickleball Clubs Worldwide</title>
+<meta name="description" content="Discover and contact tennis, padel, basketball and pickleball clubs anywhere in the world. Ratings, photos, events, and direct WhatsApp/Instagram contact." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="assets/js/tailwind-config.js"></script>
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-paper text-ink font-sans">
+
+<div id="nav-mount"></div>
+
+<!-- HERO -->
+<section class="relative h-[94vh] min-h-[600px] max-h-[860px] overflow-hidden">
+  <img src="https://images.unsplash.com/photo-1678734491865-d4dc8a5f5399?auto=format&fit=crop&w=2200&q=80"
+       alt="Aerial view of tennis courts" class="absolute inset-0 w-full h-full object-cover" />
+  <div class="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/40 to-ink/10"></div>
+
+  <div class="relative h-full max-w-7xl mx-auto px-5 md:px-8 flex flex-col justify-center">
+    <p class="text-white/70 text-sm font-semibold tracking-[0.2em] uppercase mb-4">Worldwide court &amp; club directory</p>
+    <h1 class="font-heading font-extrabold text-white text-4xl sm:text-5xl md:text-6xl leading-[1.05] max-w-2xl">
+      Find your next court, anywhere in the world.
+    </h1>
+    <p class="text-white/80 text-base md:text-lg max-w-xl mt-5">
+      Tennis, padel, basketball and pickleball clubs — ratings, photos, upcoming events, and a direct line to book, all in one place.
+    </p>
+
+    <!-- Sport picker + search (rendered by home.js) -->
+    <div id="sportPickerMount" class="mt-8"></div>
+
+    <form id="heroSearchForm" class="mt-4 max-w-xl flex gap-2">
+      <div class="flex-1 flex items-center gap-2 bg-white rounded-xl px-4 py-3.5 shadow-xl2">
+        <span class="text-muted w-5 h-5 flex-shrink-0" id="heroSearchIcon"></span>
+        <input id="heroSearchInput" type="text" placeholder="Search by club name, city or country..."
+               class="flex-1 outline-none text-sm md:text-base placeholder:text-muted" />
+      </div>
+      <button type="submit" class="btn btn-primary flex-shrink-0">Search</button>
+    </form>
+
+    <!-- Stats -->
+    <div class="flex items-center gap-8 mt-10 text-white">
+      <div><div class="font-heading font-bold text-2xl" id="statClubs">—</div><div class="text-xs text-white/60 mt-0.5">Clubs listed</div></div>
+      <div class="w-px h-8 bg-white/20"></div>
+      <div><div class="font-heading font-bold text-2xl" id="statCities">—</div><div class="text-xs text-white/60 mt-0.5">Cities</div></div>
+      <div class="w-px h-8 bg-white/20"></div>
+      <div><div class="font-heading font-bold text-2xl" id="statCountries">—</div><div class="text-xs text-white/60 mt-0.5">Countries</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+  <div class="max-w-xl mb-12">
+    <p class="text-sm font-semibold tracking-widest uppercase text-muted mb-3">How it works</p>
+    <h2 class="font-heading font-bold text-3xl md:text-4xl">From "where do I play?" to on the court.</h2>
+  </div>
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="reveal">
+      <div class="w-11 h-11 rounded-full bg-ink text-paper flex items-center justify-center font-heading font-bold mb-4">1</div>
+      <h3 class="font-heading font-semibold text-lg mb-2">Pick your sport &amp; city</h3>
+      <p class="text-sm text-ink-soft leading-relaxed">Filter tennis, padel, basketball or pickleball clubs by city or country, anywhere we're listed.</p>
+    </div>
+    <div class="reveal">
+      <div class="w-11 h-11 rounded-full bg-ink text-paper flex items-center justify-center font-heading font-bold mb-4">2</div>
+      <h3 class="font-heading font-semibold text-lg mb-2">Compare ratings &amp; photos</h3>
+      <p class="text-sm text-ink-soft leading-relaxed">See real facility photos, Google ratings, amenities and upcoming events before you commit.</p>
+    </div>
+    <div class="reveal">
+      <div class="w-11 h-11 rounded-full bg-ink text-paper flex items-center justify-center font-heading font-bold mb-4">3</div>
+      <h3 class="font-heading font-semibold text-lg mb-2">Contact directly</h3>
+      <p class="text-sm text-ink-soft leading-relaxed">Message the club straight on WhatsApp or Instagram — no accounts, no middlemen.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED CLUBS -->
+<section class="bg-paper-alt py-20 md:py-28">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="flex items-end justify-between mb-10">
+      <div>
+        <p class="text-sm font-semibold tracking-widest uppercase text-muted mb-3">Featured</p>
+        <h2 class="font-heading font-bold text-3xl md:text-4xl">Clubs worth the trip</h2>
+      </div>
+      <a href="clubs.html" class="hidden sm:inline-flex btn btn-secondary btn-sm">All clubs</a>
+    </div>
+    <div id="featuredGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- BROWSE BY CITY -->
+<section class="max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-28">
+  <div class="max-w-xl mb-10">
+    <p class="text-sm font-semibold tracking-widest uppercase text-muted mb-3">Browse</p>
+    <h2 class="font-heading font-bold text-3xl md:text-4xl">Explore by city</h2>
+  </div>
+  <div id="cityGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4"></div>
+</section>
+
+<!-- LIST YOUR CLUB CTA -->
+<section class="max-w-7xl mx-auto px-5 md:px-8 pb-20 md:pb-28">
+  <div class="bg-ink text-paper rounded-2xl px-6 md:px-16 py-14 md:py-16 flex flex-col md:flex-row items-center justify-between gap-8">
+    <div class="max-w-lg">
+      <h2 class="font-heading font-bold text-2xl md:text-3xl mb-3">Run a club? Get discovered.</h2>
+      <p class="text-white/70 text-sm md:text-base">List your tennis, padel, basketball or pickleball club on CourtsNearMe — free, and takes two minutes.</p>
+    </div>
+    <a href="list-your-club.html" class="btn bg-white text-ink hover:opacity-90 flex-shrink-0">List your club</a>
+  </div>
+</section>
+
+<div id="footer-mount"></div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/images.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

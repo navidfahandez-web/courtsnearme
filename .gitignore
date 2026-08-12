@@ -1,0 +1,5 @@
+.DS_Store
+.claude/settings.local.json
+
+# Legacy assets from an earlier single-sport concept, unused by the current site
+Media*/
