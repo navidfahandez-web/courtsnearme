@@ -52,5 +52,4 @@ const CITY_IMAGES = {
   Ajman: "https://images.pexels.com/photos/34442253/pexels-photo-34442253.jpeg?auto=compress&cs=tinysrgb&w=1200",
   "Ras Al Khaimah": "https://images.pexels.com/photos/18250400/pexels-photo-18250400.jpeg?auto=compress&cs=tinysrgb&w=1200",
   Fujairah: "https://images.pexels.com/photos/33021019/pexels-photo-33021019.jpeg?auto=compress&cs=tinysrgb&w=1200",
-  Sevilla: "https://images.pexels.com/photos/17986630/pexels-photo-17986630.jpeg?auto=compress&cs=tinysrgb&w=1200",
 };
