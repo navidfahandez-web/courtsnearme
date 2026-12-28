@@ -3445,6 +3445,212 @@ const CLUBS = [
     description: "Portuguese basketball club competing in the Liga Portuguesa de Basquetebol, playing home games at the 2,179-seat Dragão Arena, opened in 2009.",
     indoor: true, featured: false, amenities: [], events: [],
   },
+
+  // ---- Dublin, Ireland ----
+  {
+    id: "bushy-park-padel-club", name: "Bushy Park Padel Club", sport: "padel", city: "Dublin", country: "Ireland",
+    address: "Rathdown Ave, Terenure, Dublin 6W, D6W TX24, Ireland", rating: null, reviewCount: null,
+    phone: "+353 1 490 5960", instagram: null, facebook: null, website: "https://www.bushytennispadel.ie",
+    description: "Described as Ireland's original padel club, with outdoor padel courts alongside artificial grass and clay tennis courts in Terenure.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "house-of-padel-dublin", name: "House of Padel", sport: "padel", city: "Dublin", country: "Ireland",
+    address: "Ballymount, Dublin 12, Ireland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Ireland's first fully indoor padel club, with four indoor courts in Ballymount.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "west-wood-club-leopardstown", name: "West Wood Club (Leopardstown)", sport: "tennis", city: "Dublin", country: "Ireland",
+    address: "Leopardstown, Dublin 18, Ireland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: "https://westwood.ie",
+    description: "Large multi-site club describing itself as Ireland's biggest tennis club, with 7 tennis courts plus padel courts at its Leopardstown location.",
+    indoor: "mixed", featured: false, amenities: [], events: [],
+  },
+  {
+    id: "ob-padel-dublin", name: "OB Padel", sport: "padel", city: "Dublin", country: "Ireland",
+    address: "28a Anglesea Rd, Ballsbridge, Dublin 4, Ireland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel club in Ballsbridge with three courts and a clubhouse cafe, bookable via Playtomic.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "fitzwilliam-ltc-dublin", name: "Fitzwilliam Lawn Tennis Club", sport: "tennis", city: "Dublin", country: "Ireland",
+    address: "Ranelagh, Dublin 6, Ireland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "One of Ireland's oldest and most iconic tennis clubs, also offering squash and padel; a private members' club.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "druid-padel-kimmage", name: "Druid Padel (Kimmage)", sport: "padel", city: "Dublin", country: "Ireland",
+    address: "Kimmage, Dublin 12, Ireland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel operator with courts in Kimmage, part of a multi-site Dublin chain that also runs clubs in Ringsend and Ashtown.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "shankill-tennis-club-dublin", name: "Shankill Tennis Club", sport: "tennis", city: "Dublin", country: "Ireland",
+    address: "Shanganagh Park, Shankill, Co. Dublin, Ireland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Community tennis club based at Shanganagh Park in south County Dublin.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+
+  // ---- Athens, Greece ----
+  {
+    id: "athens-lawn-tennis-club", name: "Athens Lawn Tennis Club", sport: "tennis", city: "Athens", country: "Greece",
+    address: "Leof. Vasilissis Olgas 1, Athina 105 57, Greece", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Founded in 1895, the oldest tennis club in Greece; it hosted the tennis events of the 1896 and 1906 Olympic Games and also runs squash, bridge and gymnastics sections.",
+    indoor: false, featured: true, amenities: [], events: [],
+  },
+  {
+    id: "ten-twenty-voula", name: "Ten Twenty Voula", sport: "padel", city: "Athens", country: "Greece",
+    address: "Leof. Alkionidon 4, 16673 Voula, Athens, Greece", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "All-day sports and wellness club on the Athenian Riviera with 7 padel courts, 4 tennis courts and 2 pickleball courts.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "athens-padel-club-glyfada", name: "Athens Padel Club", sport: "padel", city: "Athens", country: "Greece",
+    address: "Glyfada, Athens, Greece", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel and tennis facility in the southern Athens suburb of Glyfada.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "halandri-tennis-club", name: "Halandri Tennis Club", sport: "tennis", city: "Athens", country: "Greece",
+    address: "Chalandri, Athens, Greece", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Tennis club in the northern Athens suburb of Chalandri (Halandri).",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "la-sfaira-padel-athens", name: "La Sfaira Padel", sport: "padel", city: "Athens", country: "Greece",
+    address: "Agia Paraskevi, Athens, Greece", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Small urban padel club in the northern Athens suburb of Agia Paraskevi, near the Marathon route into the city centre.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+
+  // ---- Warsaw, Poland ----
+  {
+    id: "warsaw-padel-club", name: "Warsaw Padel Club", sport: "padel", city: "Warsaw", country: "Poland",
+    address: "Annopol 3, Warsaw, Poland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "One of the most modern indoor padel venues in Warsaw, with 11 panoramic courts and an attached squash section.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "interpadel-warszawa", name: "InterPadel Warszawa", sport: "padel", city: "Warsaw", country: "Poland",
+    address: "Bokserska 66A, 02-690 Warsaw, Poland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "One of the largest indoor padel clubs in Poland, with 11 indoor courts including nine doubles and two singles courts.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "propadel-warsaw", name: "ProPadel Warsaw", sport: "padel", city: "Warsaw", country: "Poland",
+    address: "ul. Jutrzenki 12, Warsaw, Poland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Billed as the first indoor padel club in Poland.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "padlovnia-warsaw", name: "Padlovnia", sport: "padel", city: "Warsaw", country: "Poland",
+    address: "Ursynów, Warsaw, Poland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Community-focused padel club in the Ursynów district of Warsaw.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "loba-padel-warsaw", name: "Loba Padel", sport: "padel", city: "Warsaw", country: "Poland",
+    address: "Białołęka, Warsaw, Poland", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel club with 8 courts in the Białołęka district of Warsaw.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+
+  // ---- Austin, United States ----
+  {
+    id: "austin-tennis-pickleball-center", name: "Austin Tennis and Pickleball Center", sport: "pickleball", city: "Austin", country: "United States",
+    address: "Walnut Creek Sports Park, Austin, TX, USA", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: "https://www.austintexas.gov/pickleball",
+    description: "City-run public facility at Walnut Creek Sports Park with 8 outdoor pickleball courts, bookable through Austin Parks and Recreation.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "caswell-tennis-center-austin", name: "Caswell Tennis Center", sport: "tennis", city: "Austin", country: "United States",
+    address: "2312 Shoal Creek Blvd, Austin, TX 78705, USA", rating: null, reviewCount: null,
+    phone: "512-478-6268", instagram: null, facebook: null, website: null,
+    description: "Built in 1946, the oldest operating tennis facility in Texas; a city-run center with 8 hard courts and a practice wall.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "austin-pickle-ranch", name: "Austin Pickle Ranch", sport: "pickleball", city: "Austin", country: "United States",
+    address: "Downtown Austin, TX, USA", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Downtown indoor pickleball facility with several courts.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "the-hills-country-club-austin", name: "The Hills Country Club (Sports Complex)", sport: "tennis", city: "Austin", country: "United States",
+    address: "Lakeway, Austin, TX, USA", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Private club sports complex with 13 outdoor tennis courts and 2 climate-controlled indoor courts.",
+    indoor: "mixed", featured: false, amenities: [], events: [],
+  },
+  {
+    id: "pickleland-austin", name: "Pickleland", sport: "pickleball", city: "Austin", country: "United States",
+    address: "Pflugerville, TX, USA", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Nine-court, fully enclosed, climate-controlled pickleball facility in the Austin metro area.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "courtyard-tennis-swim-club-austin", name: "Courtyard Tennis and Swim Club", sport: "tennis", city: "Austin", country: "United States",
+    address: "West Austin, TX, USA", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Tennis facility in the hills of West Austin offering courts alongside swim amenities.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+
+  // ---- Montreal, Canada ----
+  {
+    id: "club-padel-montreal", name: "Club Padel Montreal", sport: "padel", city: "Montreal", country: "Canada",
+    address: "1802 Avenue Auguste, Greenfield Park, Longueuil, QC, Canada", rating: null, reviewCount: null,
+    phone: "+1 438 465 8689", instagram: null, facebook: null, website: null,
+    description: "Montreal's first indoor padel club, on the South Shore in Longueuil, with three indoor courts and a kids' padel school.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "kopa-padel-montreal", name: "Kopa Padel", sport: "padel", city: "Montreal", country: "Canada",
+    address: "1655 Rue Richardson, Montreal, QC, Canada", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel club in Pointe-Saint-Charles that combines padel with pilates and wellness programming.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "padel-sport-montreal", name: "Padel Sport", sport: "padel", city: "Montreal", country: "Canada",
+    address: "733 Rue Cathcart, Montreal, QC, Canada", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Downtown Montreal padel club offering membership plans or hourly court rental.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "padel-fvr-dorval", name: "Padel FVR (West Island)", sport: "padel", city: "Montreal", country: "Canada",
+    address: "2101 Trans-Canada Route, Dorval, QC, Canada", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "West Island padel club that opened in 2023 with three padel courts and one pickleball court.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "padel-ranch-montreal", name: "Padel Ranch", sport: "padel", city: "Montreal", country: "Canada",
+    address: "Montreal, QC, Canada", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Outdoor padel venue in the Montreal area, a popular first stop for players wanting to play outside.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
 ];
 
 // Derived helpers
