@@ -3906,6 +3906,205 @@ const CLUBS = [
     description: "Pickleball club and restaurant at SODO Urbanworks with indoor and outdoor courts.",
     indoor: "mixed", featured: false, amenities: [], events: [],
   },
+
+  // ---- Sydney, Australia ----
+  {
+    id: "tennis-world-sydney-olympic-park", name: "Tennis World Sydney Olympic Park", sport: "tennis", city: "Sydney", country: "Australia",
+    address: "2 Rod Laver Drive, Sydney Olympic Park, NSW 2127, Australia", rating: null, reviewCount: null,
+    phone: "+61 2 9024 7628", instagram: null, facebook: null, website: "https://www.tennisworld.net.au",
+    description: "Olympic-legacy tennis venue with around 16 courts, mixing indoor hard courts with outdoor hard and clay surfaces.",
+    indoor: "mixed", featured: false, amenities: [], events: [],
+  },
+  {
+    id: "indoor-padel-australia-alexandria", name: "Indoor Padel Australia", sport: "padel", city: "Sydney", country: "Australia",
+    address: "85 O'Riordan Street, Alexandria, NSW 2015, Australia", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel club in Alexandria with 8 indoor courts and 2 outdoor courts, among the largest padel facilities in Australia.",
+    indoor: "mixed", featured: false, amenities: [], events: [],
+  },
+  {
+    id: "tribe-padel-north-ryde", name: "Tribe Padel North Ryde", sport: "padel", city: "Sydney", country: "Australia",
+    address: "16-18 Epping Road, North Ryde, NSW 2113, Australia", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel club at Tennis World North Ryde, among the earliest established padel venues in Sydney.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "sydney-racquet-club-moore-park", name: "Sydney Racquet Club", sport: "padel", city: "Sydney", country: "Australia",
+    address: "17 Park Road North, Entertainment Quarter, Moore Park, NSW 2021, Australia", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel and pickleball club inside Moore Park's Entertainment Quarter, paired with a bar and social lounge.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "the-picklr-cronulla", name: "The Picklr Cronulla", sport: "pickleball", city: "Sydney", country: "Australia",
+    address: "7 Box Road, Caringbah, NSW 2229, Australia", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: "https://thepicklr.au",
+    description: "Purpose-built indoor pickleball club in the Sutherland Shire with 11 courts, Australia's first dedicated Picklr location.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "north-sydney-indoor-sports-centre-pickleball", name: "North Sydney Indoor Sports Centre", sport: "pickleball", city: "Sydney", country: "Australia",
+    address: "Crows Nest, NSW 2065, Australia", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Indoor sports centre in Crows Nest with wood-floor pickleball courts; membership required to play.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "qudos-bank-arena-basketball-sydney", name: "Qudos Bank Arena", sport: "basketball", city: "Sydney", country: "Australia",
+    address: "Edwin Flack Avenue, Sydney Olympic Park, NSW 2127, Australia", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: "https://qudosbankarena.com.au",
+    description: "Arena at Sydney Olympic Park that has served as the home court of the Sydney Kings in the NBL since 2016.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+
+  // ---- Vancouver, Canada ----
+  {
+    id: "vancouver-lawn-tennis-badminton-club", name: "Vancouver Lawn Tennis & Badminton Club", sport: "tennis", city: "Vancouver", country: "Canada",
+    address: "1630 West 15th Avenue, Vancouver, BC V6J 2K7, Canada", rating: null, reviewCount: null,
+    phone: "+1 604-731-2191", instagram: null, facebook: null, website: "https://vanlawn.com",
+    description: "Historic private club dating to the 1880s with 16 tennis courts, including indoor hard courts, alongside badminton and squash.",
+    indoor: "mixed", featured: false, amenities: [], events: [],
+  },
+  {
+    id: "stanley-park-tennis-courts-vancouver", name: "Stanley Park Tennis Courts", sport: "tennis", city: "Vancouver", country: "Canada",
+    address: "Beach Avenue entrance, Stanley Park, Vancouver, BC, Canada", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "City-run outdoor courts near English Bay; 6 of the park's courts are operated as paid, bookable courts each summer.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "kitsilano-community-centre-pickleball", name: "Kitsilano Community Centre", sport: "pickleball", city: "Vancouver", country: "Canada",
+    address: "2690 Larch Street, Vancouver, BC V6K 4K9, Canada", rating: null, reviewCount: null,
+    phone: "+1 604-257-6976", instagram: null, facebook: null, website: null,
+    description: "Vancouver Park Board community centre with indoor wood-floor pickleball courts, open on a drop-in fee basis.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "chinese-cultural-centre-pickleball-vancouver", name: "Chinese Cultural Centre", sport: "pickleball", city: "Vancouver", country: "Canada",
+    address: "50 East Pender Street, Vancouver, BC V6A 1T1, Canada", rating: null, reviewCount: null,
+    phone: "+1 604-658-8850", instagram: null, facebook: null, website: null,
+    description: "Cultural centre in Chinatown with indoor concrete pickleball courts.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "rogers-arena-basketball-vancouver", name: "Rogers Arena", sport: "basketball", city: "Vancouver", country: "Canada",
+    address: "800 Griffiths Way, Vancouver, BC V6B 6G1, Canada", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: "https://rogersarena.com",
+    description: "Downtown arena, formerly GM Place, that hosted the Vancouver Grizzlies of the NBA and continues to host NBA preseason games.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+
+  // ---- Gothenburg, Sweden ----
+  {
+    id: "gltk-gothenburg-tennis", name: "Göteborgs Lawntennisklubb (GLTK)", sport: "tennis", city: "Gothenburg", country: "Sweden",
+    address: null, rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Gothenburg's established tennis club, based near the Delsjön nature reserve.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "padel-arena-frihamnen-gothenburg", name: "Padel Arena Frihamnen", sport: "padel", city: "Gothenburg", country: "Sweden",
+    address: "Frihamnen 15, 417 70 Göteborg, Sweden", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Padel club on Gothenburg's harbour with 5 indoor courts and 2 outdoor courts, home to teams in the Swedish Padel League.",
+    indoor: "mixed", featured: false, amenities: [], events: [],
+  },
+  {
+    id: "best-padel-save-gothenburg", name: "Best Padel", sport: "padel", city: "Gothenburg", country: "Sweden",
+    address: "Asmundtorpsvägen 7, 417 46 Säve, Sweden", rating: 4.7, reviewCount: 34,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Outdoor padel court in Säve on the northern edge of Gothenburg.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "pata-padel-gothenburg", name: "Pata Padel", sport: "padel", city: "Gothenburg", country: "Sweden",
+    address: "Lilla Luftvärnsvägen 4, 415 33 Göteborg, Sweden", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Single outdoor padel court available without online booking.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "alelyckans-sportcenter-pickleball-gothenburg", name: "Alelyckans Sportcenter", sport: "pickleball", city: "Gothenburg", country: "Sweden",
+    address: "Gamlestadsvägen 311, 415 25 Göteborg, Sweden", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Racket-sports centre offering indoor pickleball alongside tennis, squash, badminton and table tennis, with a one-time fee for drop-in play.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+
+  // ---- Lyon, France ----
+  {
+    id: "lou-tennis-parc-lyon", name: "LOU Tennis Parc", sport: "tennis", city: "Lyon", country: "France",
+    address: "1 Quai Fillon, 69007 Lyon, France", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Riverside tennis club with 4 covered courts and 4 clay courts, plus 2 indoor padel courts.",
+    indoor: "mixed", featured: false, amenities: [], events: [],
+  },
+  {
+    id: "tcm5-lyon", name: "Tennis Club Municipal de Lyon 5 (TCM5)", sport: "tennis", city: "Lyon", country: "France",
+    address: "57 Rue des Aqueducs, 69005 Lyon, France", rating: null, reviewCount: null,
+    phone: "+33 4 78 36 39 20", instagram: null, facebook: null, website: null,
+    description: "Municipal tennis club with 11 courts and 2 padel courts in Lyon's 5th arrondissement.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "all-in-padel-lyon-decines", name: "All In Padel Lyon", sport: "padel", city: "Lyon", country: "France",
+    address: "2 Avenue Simone Veil, 69150 Décines-Charpieu, France", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "2,500-square-metre indoor padel and badminton centre co-founded by tennis player Jo-Wilfried Tsonga and footballer Anthony Lopes.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "padelshot-lyon-craponne", name: "PadelShot Lyon – Craponne", sport: "padel", city: "Lyon", country: "France",
+    address: "2 Avenue Édouard Millaud, 69290 Craponne, France", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Indoor padel club with 7 covered courts west of central Lyon.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "ldlc-arena-basketball-lyon", name: "LDLC Arena", sport: "basketball", city: "Lyon", country: "France",
+    address: "5 Avenue Simone Veil, 69150 Décines-Charpieu, France", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: "https://ldlc-arena.fr",
+    description: "Populous-designed arena that opened in 2023 as the home of LDLC ASVEL, Lyon's EuroLeague basketball club.",
+    indoor: true, featured: true, amenities: [], events: [],
+  },
+
+  // ---- Tel Aviv, Israel ----
+  {
+    id: "hapoel-tel-aviv-tennis-club", name: "Hapoel Tel Aviv Tennis Club", sport: "tennis", city: "Tel Aviv", country: "Israel",
+    address: "Rokach Boulevard 67, Tel Aviv, Israel", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Tennis club in Park HaYarkon with 18 courts, plus a pro shop, cafeteria and gym.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "maccabi-tennis-club-tel-aviv", name: "Maccabi Tennis Club", sport: "tennis", city: "Tel Aviv", country: "Israel",
+    address: "Rokach Boulevard 73, Tel Aviv, Israel", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Tennis club in Park HaYarkon with an on-site pro shop for rackets and equipment.",
+    indoor: null, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "national-sports-center-tennis-tel-aviv", name: "National Sports Center", sport: "tennis", city: "Tel Aviv", country: "Israel",
+    address: "Shitrit Street 2, Tel Aviv, Israel", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "16-court hard-court tennis facility on the edge of HaYarkon Park, open to annual members and daily court rental.",
+    indoor: false, featured: false, amenities: [], events: [],
+  },
+  {
+    id: "menora-mivtachim-arena-basketball-tel-aviv", name: "Menora Mivtachim Arena", sport: "basketball", city: "Tel Aviv", country: "Israel",
+    address: "Yad Eliyahu, Tel Aviv, Israel", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Municipally owned arena in the Yad Eliyahu neighborhood that has been the home court of Maccabi Tel Aviv B.C. since 1963.",
+    indoor: true, featured: true, amenities: [], events: [],
+  },
+  {
+    id: "shlomo-group-arena-basketball-tel-aviv", name: "Shlomo Group Arena", sport: "basketball", city: "Tel Aviv", country: "Israel",
+    address: "Tel Aviv, Israel", rating: null, reviewCount: null,
+    phone: null, instagram: null, facebook: null, website: null,
+    description: "Arena, formerly known as the Drive-in Arena, that serves as the home court of Hapoel Tel Aviv's basketball team.",
+    indoor: true, featured: false, amenities: [], events: [],
+  },
 ];
 
 // Derived helpers
